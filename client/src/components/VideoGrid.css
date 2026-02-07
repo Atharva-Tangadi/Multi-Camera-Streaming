@@ -1,0 +1,51 @@
+.video-grid-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+  width: 800px;
+  height: 450px;
+  background: #222;
+  border-radius: 16px;
+  margin: 30px 0;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+}
+
+.video-frame {
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #444;
+  height: 100%;
+}
+
+.controls {
+  margin-top: 10px;
+}
+
+button {
+  background: #222;
+  color: #fff;
+  border: 2px solid #007bff;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  margin: 0 8px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+button.active, button:hover {
+  background: #007bff;
+  color: #fff;
+} 
